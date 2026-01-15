@@ -1,0 +1,380 @@
+/* -----------------------------
+   GLOBAL STYLES
+--------------------------------*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  background-color: #fdecef;
+  /* blush pink */
+  color: #2b2b2b;
+  line-height: 1.8;
+}
+
+/* -----------------------------
+   NAVIGATION
+--------------------------------*/
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 80px;
+  background: #fff;
+}
+
+.nav-left {
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.nav-center {
+  display: flex;
+  gap: 32px;
+}
+
+.nav-center a {
+  text-decoration: none;
+  color: #999;
+  font-size: 14px;
+}
+
+.resume-btn {
+  background: #e7a1b0;
+  color: #fff;
+  padding: 10px 22px;
+  border-radius: 24px;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+/* -----------------------------
+   HERO SECTION
+--------------------------------*/
+.hero-modern {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 100px 80px;
+  background: #ffffff;
+  overflow: hidden;
+}
+
+.hero-left {
+  width: 50%;
+  z-index: 2;
+}
+
+.hero-left h1 {
+  font-size: 32px;
+  font-weight: 600;
+  color: #111;
+}
+
+.hero-left h1 span {
+  font-weight: 700;
+}
+
+.hero-left h2 {
+  font-size: 64px;
+  color: #e7a1b0;
+  margin: 12px 0 20px;
+}
+
+.hero-left .hero-desc {
+  max-width: 500px;
+  line-height: 1.7;
+  color: #555;
+  margin-bottom: 32px;
+}
+
+/* HERO BUTTONS */
+.hero-buttons {
+  display: flex;
+  gap: 16px;
+}
+
+.btn-primary {
+  background: #e7a1b0;
+  color: #fff;
+  padding: 12px 28px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.btn-outline {
+  border: 2px solid #e7a1b0;
+  color: #e7a1b0;
+  padding: 12px 28px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+/* HERO IMAGE */
+.hero-right {
+  width: 50%;
+  display: flex;
+  justify-content: center;
+  z-index: 2;
+}
+
+.hero-frame {
+  background: #f4f4f4;
+  padding: 20px;
+  border-radius: 32px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.12);
+}
+
+.hero-frame img {
+  width: 360px;
+  border-radius: 24px;
+}
+
+/* -----------------------------
+   ABOUT SECTION
+--------------------------------*/
+.about-modern {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 100px 80px;
+  background: #ffffff;
+  position: relative;
+  overflow: hidden;
+}
+
+.about-left {
+  width: 50%;
+  z-index: 2;
+}
+
+.about-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+.accent-line {
+  width: 4px;
+  height: 50px;
+  background-color: #e7a1b0;
+  border-radius: 2px;
+}
+
+.about-left h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #111;
+}
+
+.about-desc {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #555;
+  max-width: 500px;
+}
+
+.about-right {
+  width: 45%;
+  display: flex;
+  justify-content: center;
+  z-index: 2;
+}
+
+.about-frame {
+  background: #f4f4f4;
+  padding: 20px;
+  border-radius: 32px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.12);
+}
+
+.about-frame img {
+  width: 100%;
+  border-radius: 24px;
+}
+
+/* -----------------------------
+   PROJECTS MODERN SECTION
+--------------------------------*/
+.projects-modern {
+  position: relative;
+  background: #fff;
+  padding: 100px 60px;
+  overflow: hidden;
+}
+
+.project-card {
+  background: #fff;
+  border-radius: 32px;
+  padding: 40px 30px 30px;
+  /* extra top padding for mockups */
+  margin-bottom: 80px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+  position: relative;
+  overflow: visible;
+  /* allow V frames to overflow */
+}
+
+/* V-shaped project mockups */
+.project-mockups-v {
+  position: relative;
+  width: 100%;
+  height: 180px;
+  margin-bottom: 20px;
+}
+
+/* Left frame */
+.project-mockups-v .left-frame {
+  position: absolute;
+  top: 20px;
+  left: 10%;
+  width: 120px;
+  transform: rotate(-10deg);
+  border-radius: 20px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+  z-index: 1;
+  transition: transform 0.3s ease;
+}
+
+/* Center frame (largest) */
+.project-mockups-v .center-frame {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 150px;
+  transform: translateX(-50%);
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+  z-index: 2;
+  transition: transform 0.3s ease;
+}
+
+/* Right frame */
+.project-mockups-v .right-frame {
+  position: absolute;
+  top: 20px;
+  right: 10%;
+  width: 120px;
+  transform: rotate(10deg);
+  border-radius: 20px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+  z-index: 1;
+  transition: transform 0.3s ease;
+}
+
+/* Hover effect for frames */
+.project-mockups-v img:hover {
+  transform: scale(1.07) rotate(0deg);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.12);
+}
+
+/* Text overlay BELOW V frames */
+.project-text-overlay {
+  position: relative;
+  background: rgba(255, 255, 255, 0.95);
+  padding: 25px 20px;
+  border-radius: 24px;
+  margin-top: 220px;
+  /* Increased margin so text is well below V images */
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: center;
+}
+
+/* Project title & description */
+.project-title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 12px;
+}
+
+.project-summary {
+  font-size: 15px;
+  color: #555;
+  margin-bottom: 15px;
+  line-height: 1.6;
+}
+
+/* Project tags */
+.project-tags {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+.project-tags .tag {
+  background-color: #e7a1b0;
+  color: #fff;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+}
+
+.project-tags .tag:hover {
+  background-color: #d97787;
+  cursor: default;
+}
+
+/* Hover effect for project card overlay */
+.project-card:hover .project-text-overlay {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+}
+
+/* -----------------------------
+   CONTACT SECTION
+--------------------------------*/
+.contact {
+  text-align: center;
+  padding: 90px 20px;
+  background-color: #f7dfe5;
+}
+
+.contact h2 {
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+}
+
+.contact-info {
+  margin-top: 25px;
+  color: #444;
+}
+
+/* -----------------------------
+   FLOATING SHAPES (background consistency)
+--------------------------------*/
+.shape {
+  position: absolute;
+  background: rgba(231, 161, 176, 0.2);
+  z-index: 1;
+}
+
+.shape.circle {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  top: 30px;
+  left: 40px;
+}
+
+.shape.diamond.small {
+  width: 60px;
+  height: 60px;
+  transform: rotate(45deg);
+  bottom: 40px;
+  right: 60px;
+}
